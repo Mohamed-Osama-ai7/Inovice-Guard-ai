@@ -1,5 +1,7 @@
 # InvoiceGuard AI
 
+**Status:** live demo · [Case study](https://mohamed-osama-ai.vercel.app/projects/invoiceguard-ai)
+
 **Enterprise Receivables Intelligence, Multi-Signal Payment Risk & Cash-Flow Protection Platform**
 
 [![Live Application](https://img.shields.io/badge/Streamlit_Cloud-Live_Application-FF4B4B?logo=streamlit&logoColor=white)](https://inovice-guard-ai-17.streamlit.app/)
